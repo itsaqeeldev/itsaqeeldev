@@ -75,7 +75,7 @@
 | **EyeIQ** | Smart Android application | Kotlin · Android |
 | **Urdu AI Suite** | UrduTTS, UrduSTT & UrduCaptions — Urdu speech synthesis, recognition & live captions | Kotlin |
 | **AudioToVideo Editor** | Audio-to-video editor with timeline, text, stickers & audio spectrum | Kotlin · Android |
-| **Engine Sound Simulator** | Interactive Android engine sound simulator | Kotlin · Android |
+| **Engine Sound Simulator** | Interactive 3D Android engine sound simulator & audio synthesis | Kotlin · Filament · C++ |
 | **Klipz Media Kit** | Cross-platform video editor & native rendering engine | Kotlin · Rust |
 
 <details>
