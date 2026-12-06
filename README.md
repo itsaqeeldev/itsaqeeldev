@@ -71,10 +71,11 @@
 | Project | Highlights | Stack |
 |---|---|---|
 | **[SilentLink](https://github.com/itsaqeeldev/SilentLink)** | Open-source privacy & networking utility (`5 ⭐`) | Python |
-| **[Aether](https://github.com/itsaqeeldev/Aether)** | Modern Kotlin Android application | Kotlin · Android |
-| **Klipz & WebsCare Media Kit** | Cross-platform video editor, timeline geometry, audio/captions KMP SDK | Kotlin · KMP · Rust |
-| **Urdu AI Suite** | On-device Urdu Text-to-Speech, Speech-to-Text, and live video captions | Kotlin · C++ |
 | **InvoiceGo** | Offline-first invoicing mobile app & custom backend | Kotlin · Room |
+| **EyeIQ** | Smart Android application | Kotlin · Android |
+| **Urdu AI Suite** | UrduTTS, UrduSTT & UrduCaptions — Urdu speech synthesis, recognition & live captions | Kotlin · C++ |
+| **AudioToVideo Editor** | Audio-to-video editor with timeline, text, stickers & audio spectrum | Kotlin · Android |
+| **Engine Sound Simulator** | Interactive Android engine sound simulator | Kotlin · Android |
 | **[itsaqeel.dev](https://itsaqeel.dev)** | Personal developer portfolio & project showcase | TypeScript |
 
 <details>
