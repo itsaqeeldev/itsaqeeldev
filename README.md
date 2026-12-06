@@ -73,7 +73,7 @@
 | **[SilentLink](https://github.com/itsaqeeldev/SilentLink)** | Open-source privacy & networking utility (`5 ⭐`) | Python |
 | **InvoiceGo** | Offline-first invoicing Android app & custom Ktor backend | Kotlin · Room · Ktor |
 | **EyeIQ** | Smart Android application | Kotlin · Android |
-| **Urdu AI Suite** | UrduTTS, UrduSTT & UrduCaptions — Urdu speech synthesis, recognition & live captions | Kotlin · C++ |
+| **Urdu AI Suite** | UrduTTS, UrduSTT & UrduCaptions — Urdu speech synthesis, recognition & live captions | Kotlin |
 | **AudioToVideo Editor** | Audio-to-video editor with timeline, text, stickers & audio spectrum | Kotlin · Android |
 | **Engine Sound Simulator** | Interactive Android engine sound simulator | Kotlin · Android |
 | **Klipz Media Kit** | Cross-platform video editor & native rendering engine | Kotlin · Rust |
