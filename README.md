@@ -71,12 +71,12 @@
 | Project | Highlights | Stack |
 |---|---|---|
 | **[SilentLink](https://github.com/itsaqeeldev/SilentLink)** | Open-source privacy & networking utility (`5 ⭐`) | Python |
-| **InvoiceGo** | Offline-first invoicing mobile app & custom backend | Kotlin · Room |
+| **InvoiceGo** | Offline-first invoicing Android app & custom Ktor backend | Kotlin · Room · Ktor |
 | **EyeIQ** | Smart Android application | Kotlin · Android |
 | **Urdu AI Suite** | UrduTTS, UrduSTT & UrduCaptions — Urdu speech synthesis, recognition & live captions | Kotlin · C++ |
 | **AudioToVideo Editor** | Audio-to-video editor with timeline, text, stickers & audio spectrum | Kotlin · Android |
 | **Engine Sound Simulator** | Interactive Android engine sound simulator | Kotlin · Android |
-| **[itsaqeel.dev](https://itsaqeel.dev)** | Personal developer portfolio & project showcase | TypeScript |
+| **Klipz Media Kit** | Cross-platform video editor & native rendering engine | Kotlin · Rust |
 
 <details>
 <summary>Earlier Android & AI Builds</summary>
