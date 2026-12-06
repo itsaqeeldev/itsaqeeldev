@@ -6,7 +6,7 @@
 <!-- Typing line -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=900&height=40&color=7DF9FF&lines=Android+%26+Flutter+Developer;Clean+Architecture+%7C+MVVM+%7C+Compose;On-device+AI:+ML+Kit+%7C+TFLite+%7C+MediaPipe;Offline-first+Apps+with+CI%2FCD"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=900&height=40&color=7DF9FF&lines=Android+%26+Kotlin+Multiplatform+Engineer;Jetpack+Compose+%7C+Clean+Architecture+%7C+MVVM;On-Device+AI:+Speech%2C+TTS%2FSTT+%26+ML+Kit;Media+Systems+%26+Open+Source+Contributor"
     alt="Typing intro"
   />
 </p>
@@ -17,96 +17,77 @@
 </p>
 
 <p align="center">
-  <!-- Opens Gmail compose in the browser -->
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqeelabbas34@gmail.com&su=Hello%20Aqeel&body=Hi%20Aqeel%2C%0A%0A" rel="nofollow">
-    <img src="https://img.shields.io/badge/Email-Open%20in%20Gmail-DB4437?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail">
+  <a href="https://itsaqeel.dev">
+    <img src="https://img.shields.io/badge/Portfolio-itsaqeel.dev-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 
   <a href="https://www.linkedin.com/in/aqeel-abbas-58b3aa327">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
-  <a href="https://github.com/itsaqeeldev?tab=followers">
-    <img src="https://img.shields.io/github/followers/itsaqeeldev?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=181717" alt="Followers">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqeelabbas34@gmail.com&su=Hello%20Aqeel&body=Hi%20Aqeel%2C%0A%0A" rel="nofollow">
+    <img src="https://img.shields.io/badge/Email-Gmail-DB4437?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail">
   </a>
 
-  <a href="https://github.com/itsaqeeldev?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos">
+  <a href="https://github.com/itsaqeeldev?tab=followers">
+    <img src="https://img.shields.io/github/followers/itsaqeeldev?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=181717" alt="Followers">
   </a>
 </p>
 
 ---
 
-## 🔭 What I’m Building
-- Clean-architecture Android/Flutter apps (Material 3, Compose)
-- On-device **AI** with **ML Kit, TFLite, MediaPipe**
-- **CI/CD** with GitHub Actions + Fastlane
+## 🔭 What I'm Building
+- **Android & Kotlin Multiplatform (KMP)** apps with Jetpack Compose, Material 3, and offline-first Clean Architecture
+- **Media & Video Systems** — timeline geometry, audio waveforms, and rendering pipelines (Kotlin, KMP, Rust)
+- **On-Device AI & Speech** — Urdu TTS/STT, live captioning, and ML Kit / TFLite / MediaPipe integrations
+- **Automated CI/CD** — Gradle quality gates, GitHub Packages publishing, and GitHub Actions workflows
 
-## 🧰 Tech Stack 
+## 🌐 Open Source Contributions
+- **[`shayann07/liquidglass`](https://github.com/shayann07/liquidglass)** — *iOS 26/27 Liquid Glass renderer for Android, Desktop, Web, and .NET*
+  - Cut Android first-tap Vulkan pipeline compile hitch on Pixel 7 from 326–352 ms to 67–91 ms ([`#86`](https://github.com/shayann07/liquidglass/pull/86))
+  - Added Compose Web/Wasm startup loader and WebGL context-loss recovery ([`#85`](https://github.com/shayann07/liquidglass/pull/85))
+  - Fixed Material 3 Glass Slider track geometry and showcase polish across desktop & web ([`#84`](https://github.com/shayann07/liquidglass/pull/84))
+  - Resolved nested-theme view lifetime and sampled-field cache allocations ([`#83`](https://github.com/shayann07/liquidglass/pull/83))
 
-<!-- Row 1 -->
+## 🧰 Tech Stack
+
+<!-- Row 1: Core Languages -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin" height="54" title="Kotlin" alt="Kotlin"/>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,rust,ts,dart" height="46" alt="Core Languages"/>
 </p>
 
-<!-- Row 2 -->
+<!-- Row 2: Mobile & Web Frameworks -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java" height="48" title="Java" alt="Java"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=dart" height="48" title="Dart" alt="Dart"/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,gradle,flutter,astro,react" height="42" alt="Frameworks & Build Tools"/>
 </p>
 
-<!-- Row 3 -->
+<!-- Row 3: Data, Backend & DevOps -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter" height="44" title="Flutter" alt="Flutter"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="44" title="Android Studio" alt="Android Studio"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=gradle" height="44" title="Gradle" alt="Gradle"/>
+  <img src="https://skillicons.dev/icons?i=firebase,sqlite,postgres,graphql,git,githubactions,docker,linux" height="38" alt="Data & DevOps"/>
 </p>
 
-<!-- Row 4 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=graphql" height="40" title="GraphQL" alt="GraphQL"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" title="Firebase" alt="Firebase"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40" title="SQLite" alt="SQLite"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" title="PostgreSQL" alt="PostgreSQL"/>
-</p>
-
-<!-- Row 5 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git" height="36" title="Git" alt="Git"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=githubactions" height="36" title="GitHub Actions" alt="GitHub Actions"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" height="36" title="Docker" alt="Docker"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=linux" height="36" title="Linux" alt="Linux"/>
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman" height="36" title="Postman" alt="Postman"/>
-</p>
-
-
-
-## 🚀 Featured Projects
-
-<details>
-<summary>Click to expand</summary>
+## 🚀 Selected Projects
 
 | Project | Highlights | Stack |
 |---|---|---|
-| **ExpenseTracker** | Biometric-secured budgeting; categories & insights; export CSV; **offline-first** | Kotlin · Room |
-| **MyAI** | Real-time AI chat; streamed Markdown; typing indicators; chat memory | Kotlin · Retrofit |
-| **AI Trust Ledger** | Plans, ROI, team profit, payouts; audit-friendly history | Kotlin · Cloud Functions |
-| **BitBloom** | Crypto wallet & staking; IPN handling; balances & history | Kotlin · CoinPayments API |
-| **Miner** | Crypto wallet & staking; IPN handling; balances & history | Kotlin · CoinPayments API · Cloud Functions |
-| **Facenet** | Face recognition app; marks attendance | Kotlin · ML Kit · TFLite · Jetpack Compose |
+| **[SilentLink](https://github.com/itsaqeeldev/SilentLink)** | Open-source privacy & networking utility (`5 ⭐`) | Python |
+| **[Aether](https://github.com/itsaqeeldev/Aether)** | Modern Kotlin Android application | Kotlin · Android |
+| **Klipz & WebsCare Media Kit** | Cross-platform video editor, timeline geometry, audio/captions KMP SDK | Kotlin · KMP · Rust |
+| **Urdu AI Suite** | On-device Urdu Text-to-Speech, Speech-to-Text, and live video captions | Kotlin · C++ |
+| **InvoiceGo** | Offline-first invoicing mobile app & custom backend | Kotlin · Room |
+| **[itsaqeel.dev](https://itsaqeel.dev)** | Personal developer portfolio & project showcase | TypeScript |
+
+<details>
+<summary>Earlier Android & AI Builds</summary>
+
+| Project | Highlights | Stack |
+|---|---|---|
+| **Facenet** | On-device face recognition attendance system | Kotlin · ML Kit · TFLite · Compose |
+| **ExpenseTracker** | Biometric-secured offline-first budgeting with CSV export | Kotlin · Room |
+| **MyAI** | Real-time AI chat with streamed Markdown & persistent memory | Kotlin · Retrofit |
+| **[Wellness-App-Compose](https://github.com/itsaqeeldev/Wellness-App-Compose)** | Material 3 wellness tracker built with Jetpack Compose | Kotlin · Compose |
 
 </details>
-
 
 ## 📊 Live Stats
 
@@ -117,10 +98,6 @@
     alt="GitHub Activity Stats"
   />
 </p>
-
-
-
-
 
 <!-- Animated extras -->
 <p align="center">
@@ -146,22 +123,22 @@
 
 ---
 
-## 🎓 Learning Journey
+## 🎓 Education & Milestones
 
-| Year | Milestone |
-|------|-----------|
-| 2022 → Present | **B.S. in Software Engineering** — University of Sargodha |
-| 2024 | **Android Dev Bootcamp** — Enfotrix |
-| 2025* | **Android Basics Nanodegree** — _ongoing_ |
+| Period | Milestone |
+|---|---|
+| 2022 – 2026 | **B.S. in Software Engineering** — University of Sargodha |
+| 2024 | **Android Development Bootcamp** — Enfotrix |
 
 ## 🤝 Connect
 
 <p align="center">
-  <!-- Gmail compose -->
+  <a href="https://itsaqeel.dev">
+    <img src="https://img.shields.io/badge/Website-itsaqeel.dev-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Website">
+  </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aqeelabbas34@gmail.com&su=Hello%20Aqeel&body=Hi%20Aqeel%2C%0A%0A" rel="nofollow">
     <img src="https://img.shields.io/badge/Email-aqeelabbas34%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail">
   </a>
-
   <a href="https://linkedin.com/in/aqeel-abbas-58b3aa327">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge">
   </a>
@@ -171,4 +148,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f172a,50:1e293b,100:334155" width="100%" alt="Footer"/>
 </p>
-
