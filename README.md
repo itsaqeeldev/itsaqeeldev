@@ -6,7 +6,7 @@
 <!-- Typing line -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=900&height=40&color=7DF9FF&lines=Android+%26+Kotlin+Multiplatform+Engineer;Jetpack+Compose+%7C+Clean+Architecture+%7C+MVVM;On-Device+AI:+Speech%2C+TTS%2FSTT+%26+ML+Kit;Media+Systems+%26+Open+Source+Contributor"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=900&height=40&color=7DF9FF&lines=Android+%26+Kotlin+Multiplatform+Engineer;Jetpack+Compose+%7C+Clean+Architecture+%7C+MVVM;Offline-First+Mobile+Apps+%26+Backend+APIs;Open+Source+Contributor+%40+liquidglass"
     alt="Typing intro"
   />
 </p>
@@ -38,8 +38,8 @@
 
 ## 🔭 What I'm Building
 - **Android & Kotlin Multiplatform (KMP)** apps with Jetpack Compose, Material 3, and offline-first Clean Architecture
-- **Media & Video Systems** — timeline geometry, audio waveforms, and rendering pipelines (Kotlin, KMP, Rust)
-- **On-Device AI & Speech** — Urdu TTS/STT, live captioning, and ML Kit / TFLite / MediaPipe integrations
+- **Backend & APIs** — REST services, Cloud Functions, database design, and custom app backends
+- **Media & Video Tooling** — timeline geometry, audio waveforms, and rendering pipelines (Kotlin, KMP, Rust)
 - **Automated CI/CD** — Gradle quality gates, GitHub Packages publishing, and GitHub Actions workflows
 
 ## 🌐 Open Source Contributions
