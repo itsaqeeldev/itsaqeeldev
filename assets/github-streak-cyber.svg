@@ -81,15 +81,15 @@
 
   <!-- Values -->
   <text x="150" y="181" text-anchor="middle" fill="#F4FEFF" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="900">
-    5,300
+    5,345
   </text>
 
   <text x="420" y="181" text-anchor="middle" fill="#F4FEFF" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="900">
-    56
+    57
   </text>
 
   <text x="690" y="181" text-anchor="middle" fill="#F4FEFF" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="900">
-    56
+    57
   </text>
 
   <!-- Bottom cyber frame moved up as one complete frame -->
